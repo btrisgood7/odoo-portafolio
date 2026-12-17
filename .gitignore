@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Odoo
+*.pot~
+filestore/
+sessions/
+*.log
+odoo.conf
+.odoorc
+
+# Docker / entorno local
+.env
+docker-compose.override.yml
+
+# Editores / SO
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Respaldos y dumps
+*.dump
+*.sql
+*.zip
+*.bak
